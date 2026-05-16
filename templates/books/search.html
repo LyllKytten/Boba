@@ -1,0 +1,24 @@
+{% extends 'books/base.html' %}
+
+{% block title %}Поиск книг{% endblock %}
+
+{%  block content %}
+<div class="search">
+    <div class="search-panel">
+        <h1>Поиск книги</h1>
+        <form method="GET" action="{% url 'search' %}" class="seach-form">
+            <input type="text" name="q" placeholder="Введите название книги" class="seach-input" autocomplete="off">
+        </form>
+    </div>
+    <div class="card">
+        {% if books %}
+            <h3>Результаты поиска:</h3>
+            <ul>
+            {% for book in books %}
+                <li><b><a href="{% url 'book_detail' book.id %}">{{ book.name }}</a></b></li>
+            {% endfor %}
+            </ul>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

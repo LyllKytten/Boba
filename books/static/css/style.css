@@ -1,0 +1,11 @@
+.registration {
+    display: flex;
+    flex-direction: column;
+    margin: 1rem;
+    max-width: 500px;
+}
+
+.label {
+    display: flex;
+    justify-content: space-between;
+}

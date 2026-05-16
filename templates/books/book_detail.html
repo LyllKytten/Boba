@@ -1,0 +1,24 @@
+{% extends 'books/base.html' %}
+
+{% block title %}
+	{{ book.name }}
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <img src="{{ book.details.file.url }}" alt="aaa">
+    <div>
+        <h1>{{ book.name }}</h1>
+        <p><strong>Автор:</strong> {{ book.author }}</p>
+        <p><strong>Дата публикации:</strong> {{ book.publication_date }}</p>
+        <p>{{ book.details.description }}</p>
+    </div>
+
+    <div class="author-detail">
+        <div class="author-info">
+            <h3>Об авторе</h3>
+            <p>{{ book.author.bio }}</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

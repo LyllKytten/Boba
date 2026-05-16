@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<h1>Book List</h1>
+<a href="{% url 'book_create' %}">Add book</a>
+<ul>
+    {% for book in books %}
+        <li>
+            <strong>{{ book.title }}</strong> by {{ book.author }}
+            (<a href="{% url 'book_update' book.pk %}">Edit</a> | <a href="{% url 'book_delete' book.pk %}">Delete</a>)
+        </li>
+    {% endfor %}
+</ul>
+</body>
+</html>

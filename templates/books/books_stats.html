@@ -1,0 +1,21 @@
+{% extends 'books/base.html' %}
+
+{% block title %}
+	{{ book.name }}
+{% endblock %}
+
+{% block content %}
+<h1>Statistic</h1>
+    <ul>
+    {% for data in books_per_author %}а
+        <li>
+            <span style="color: gray">{{ data.author__name }}</span>
+            <span style="color: red">{{ data.counter }}</span>
+        </li>
+        {% empty %}
+        <li>
+            <span style="color:red">NO DATA!!!</span>
+        </li>
+    {% endfor %}
+    </ul>
+{% endblock %}

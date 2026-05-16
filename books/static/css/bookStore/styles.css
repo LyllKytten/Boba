@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1024px;
+}
+
+body {
+    background: green;
+}
+
+header {
+    position: sticky;
+    max-width: 100%;
+    width: 100% !important;
+    max-height: 5rem;
+    height: 4rem !important;
+    background: darkgreen;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+}
+
+.nav h1 {
+    margin: auto 1rem;
+}
+
+.nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 200px;
+}
